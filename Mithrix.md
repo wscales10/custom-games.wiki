@@ -9,3 +9,8 @@ Healing from items should be multiplied by HealingModifiers[1]
 Health increases not seen as healing should be divided by HealingModifiers[0]
 
 Healing modifiers are vectors (is healing multiplier, regen amplification amount : healing multiplier, 0)
+
+# Options
+The variable Global.Options can be used for assorted settings:
+[0]: Music Mode
+[1]: Use "Local Player"
