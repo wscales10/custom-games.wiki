@@ -12,5 +12,8 @@ Healing modifiers are vectors (is healing multiplier, regen amplification amount
 
 # Options
 The variable Global.Options can be used for assorted settings:
-[0]: Music Mode
-[1]: Use "Local Player"
+
+| Index | Option | Values |
+| ----- | ------ | ------ |
+| 0 | Music Mode | Overwatch = 0, Scuffed = 1, Broadcast = 2 |
+| 1 | Use "Local Player" | True , False |
