@@ -17,3 +17,21 @@ The variable Global.Options can be used for assorted settings:
 | ----- | ------ | ------ |
 | 0 | Music Mode | Overwatch = 0, Scuffed = 1, Broadcast = 2 |
 | 1 | Use "Local Player" | True , False |
+
+# CanDash
+0. Is dash ability enabled (not including cooldown, charges)
+1. Number of dash charges
+2. Time at which dash charges are replenished
+
+# Dash modes
+
+In either mode, you can only dash in one of four directions. x and z are the X and Z components of the player's throttle.
+
+## In the first mode
+### If x is zero
+If z is zero, then dash forwards, otherwise dash backwards.
+### If x is not zero
+Just use the x component
+## In the second mode
+### If x is zero
+### If x is not zero
