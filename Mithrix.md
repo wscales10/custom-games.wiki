@@ -22,6 +22,7 @@ The variable Global.Options can be used for assorted settings:
 0. Is dash ability enabled (not including cooldown, charges)
 1. Number of dash charges
 2. Time at which dash charges are replenished
+3. Dash mode (0 == original, 1 = new)
 
 # Dash modes
 
