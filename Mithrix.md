@@ -23,16 +23,3 @@ The variable Global.Options can be used for assorted settings:
 1. Number of dash charges
 2. Time at which dash charges are replenished
 3. Dash mode (0 == original, 1 = new)
-
-# Dash modes
-
-In either mode, you can only dash in one of four directions. x and z are the X and Z components of the player's throttle.
-
-## In the first mode
-### If x is zero
-If z is zero, then dash forwards, otherwise dash backwards.
-### If x is not zero
-Just use the x component
-## In the second mode
-### If x is zero
-### If x is not zero
