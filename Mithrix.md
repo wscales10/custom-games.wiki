@@ -4,9 +4,11 @@ If a RoR2 attack does x% base damage, then calculate the OW damage as follows:
 * If the attack has a proc coefficient of zero, then make the damager null and multiply the above value by the attacker's BaseDamageMultiplier value.
 
 # Healing
-Raw healing numbers carried over from RoR2 (e.g. 20 hp for Medkit) should be multiplied by HealthScale[0]
-Healing from items should be multiplied by HealingModifiers[1]
-Health increases not seen as healing should be divided by HealingModifiers[0]
+Raw healing numbers carried over from RoR2 (e.g. 20 hp for Medkit) should be multiplied by HealthScale[0].
+
+Healing from items should be multiplied by HealingModifiers[1].
+
+Health increases not seen as healing should be divided by HealingModifiers[0].
 
 Healing modifiers are vectors (is healing multiplier, regen amplification amount : healing multiplier, 0)
 
