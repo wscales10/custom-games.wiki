@@ -18,8 +18,9 @@ The variable Global.Options can be used for assorted settings:
 | Index | Option | Values |
 | ----- | ------ | ------ |
 | 0 | Music Mode | Overwatch = 0, Scuffed = 1, Broadcast = 2 |
-| 1 | Use "Local Player" | True , False |
+| 1 | Use "Local Player" | True, False |
 | 2 | Allow boss to move during setup | True, False |
+| 3 | Command | True, False |
 
 # CanDash
 0. Is dash ability enabled (not including cooldown, charges)
