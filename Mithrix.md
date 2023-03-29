@@ -21,6 +21,9 @@ The variable Global.Options can be used for assorted settings:
 | 1 | Use "Local Player" | True, False |
 | 2 | Allow boss to move during setup | True, False |
 | 3 | Command | True, False |
+| 4 | Death | True, False |
+| 5 | Frailty | True, False |
+| 6 | Glass | True, False |
 
 # CanDash
 0. Is dash ability enabled (not including cooldown, charges)
