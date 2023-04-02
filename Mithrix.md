@@ -30,3 +30,7 @@ The variable Global.Options can be used for assorted settings:
 1. Number of dash charges
 2. Time at which dash charges are replenished
 3. Dash mode (0 == original, 1 = new)
+
+# DamageItemsValue
+Support heroes except Zenyatta should spend >= 28% of their gold on damage items
+Other heroes should spend >= 24%
